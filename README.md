@@ -9,12 +9,7 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/LeandroCell/LeandroCell/main/leo-ascii.svg" width="370"/></td>
-<td><img src="https://raw.githubusercontent.com/LeandroCell/LeandroCell/main/leo-name-ascii.svg" width="490"/></td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/LeandroCell/LeandroCell/main/leo-name-ascii.svg" alt="LeandroCell" width="100%"/>
 
 </div>
 
